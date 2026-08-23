@@ -1,7 +1,8 @@
 
 
 
-#  About Me:
+## About Me:
+
 I'm currently pursuing my BSc in CSE at MIST, alongside projects like a secure JavaFX desktop app and several e-commerce platforms.<br> I'm looking to collaborate on projects that bridge the gap between AI, business, and entrepreneurship.<br> I'm currently learning how to integrate AI tools into my workflow.<br> Ask me about building secure applications with clean architecture and JavaFX<br>
 
 
